@@ -1,0 +1,11 @@
+ultralytics==8.3.81
+torch>=2.6
+opencv-python>=4.10
+numpy>=2.1
+scipy>=1.15
+PyYAML>=6.0
+Pillow>=10.4
+# optional: smaller ONNX export
+onnxslim
+# optional: VLM labelling step (vlm_colour.py); needs a transformers release with Qwen3-VL
+transformers

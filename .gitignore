@@ -1,0 +1,7 @@
+data/
+models/
+results/
+*.pt
+*.onnx
+*.engine
+__pycache__/
